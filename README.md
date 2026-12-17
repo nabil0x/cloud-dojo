@@ -1,5 +1,7 @@
 # ☁️ Cloud Dojo — Learn Docker & AWS Hands-On (Gamified DevOps Course)
 
+**Project page:** [tools.glyphsmith.dev/cloud-dojo](https://tools.glyphsmith.dev/cloud-dojo), part of [Glyphsmith](https://glyphsmith.dev/), the research and engineering practice of Ann Naser Nabil.
+
 [![GitHub stars](https://img.shields.io/github/stars/nabil0x/cloud-dojo?style=social)](https://github.com/nabil0x/cloud-dojo)
 [![License: MIT](https://img.shields.io/github/license/nabil0x/cloud-dojo)](LICENSE)
 [![1600 XP](https://img.shields.io/badge/XP-1600-blueviolet)](ROADMAP.md)
